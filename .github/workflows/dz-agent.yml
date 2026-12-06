@@ -2,6 +2,8 @@ name: DZ MCP-1 agent run
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
 
 jobs:
   run-agent:
