@@ -1,0 +1,254 @@
+Processing request of type ListToolsRequest
+Processing request of type ListToolsRequest
+Processing request of type CallToolRequest
+response: https://grokipedia.com/api/typeahead?query=MCP+Model+Context+Protocol+%D0%B4%D0%BB%D1%8F+AI-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D0%BE%D0%B2&limit=1 200
+response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=MCP%20Model%20Context%20Protocol%20%D0%B4%D0%BB%D1%8F%20AI-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D0%BE%D0%B2 429
+response: https://search.brave.com/search?q=MCP+Model+Context+Protocol+%D0%B4%D0%BB%D1%8F+AI-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D0%BE%D0%B2&source=web 429
+response: https://www.mojeek.com/search?q=MCP+Model+Context+Protocol+%D0%B4%D0%BB%D1%8F+AI-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D0%BE%D0%B2 200
+response: https://html.duckduckgo.com/html/ 202
+response: https://search.yahoo.com/search;_ylt=IECJ9pMFIWZcP-nN_8r1SPfu;_ylu=s_Z_-ugvPZLi4UsS6vOMTycV_opPwGS9GTnFVUp6HjGgVMw?p=MCP+Model+Context+Protocol+%D0%B4%D0%BB%D1%8F+AI-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D0%BE%D0%B2 200
+response: https://www.startpage.com/ 200
+response: https://www.startpage.com/sp/captcha-block?bc=US&bi=Weyro&be=743a96d1a63a3abc1200cad1655d3245&bds_t=1796574527Tf96e24e45d8df35b237e72e96270ab513d490e50392f18a5007e9b5148eb4f5c&bds_s=f8df26cb3fb64d9b81622e0fe2fb2c04&abe=0&qsr=en_US&lui=english&language=english&abd=0&abp=1&sc=&segment=organic&t=device&qadf=moderate&query=MCP+Model+Context+Protocol+%D0%B4%D0%BB%D1%8F+AI-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D0%BE%D0%B2&cat=web&cmd=gen_page 200
+Processing request of type CallToolRequest
+response: https://grokipedia.com/api/typeahead?query=Model+Context+Protocol+%D0%BA%D1%83%D1%80%D1%81&limit=1 200
+response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Model%20Context%20Protocol%20%D0%BA%D1%83%D1%80%D1%81 200
+response: https://search.yahoo.com/search;_ylt=zFHfx7vfqX_boz2BDvtNYFAh;_ylu=q006tb-otkNq4Fw7diQBJyL8DBuQwxfgNFLBPBGrTonYgQU?p=Model+Context+Protocol+%D0%BA%D1%83%D1%80%D1%81 200
+response: https://www.mojeek.com/search?q=Model+Context+Protocol+%D0%BA%D1%83%D1%80%D1%81 200
+response: https://www.startpage.com/ 200
+response: https://www.startpage.com/sp/search 200
+response: https://html.duckduckgo.com/html/ 202
+response: https://search.brave.com/search?q=Model+Context+Protocol+%D0%BA%D1%83%D1%80%D1%81&source=web 429
+Processing request of type CallToolRequest
+response: https://grokipedia.com/api/typeahead?query=Model+Context+Protocol+%D0%BA%D0%BE%D0%BD%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D0%B8%D1%8F+%D0%BC%D0%B8%D1%82%D0%B0%D0%BF+%D0%B2%D0%B5%D0%B1%D0%B8%D0%BD%D0%B0%D1%80&limit=1 200
+response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Model%20Context%20Protocol%20%D0%BA%D0%BE%D0%BD%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D0%B8%D1%8F%20%D0%BC%D0%B8%D1%82%D0%B0%D0%BF%20%D0%B2%D0%B5%D0%B1%D0%B8%D0%BD%D0%B0%D1%80 429
+response: https://www.startpage.com/ 200
+response: https://www.startpage.com/sp/search 200
+response: https://www.mojeek.com/search?q=Model+Context+Protocol+%D0%BA%D0%BE%D0%BD%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D0%B8%D1%8F+%D0%BC%D0%B8%D1%82%D0%B0%D0%BF+%D0%B2%D0%B5%D0%B1%D0%B8%D0%BD%D0%B0%D1%80 200
+response: https://search.brave.com/search?q=Model+Context+Protocol+%D0%BA%D0%BE%D0%BD%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D0%B8%D1%8F+%D0%BC%D0%B8%D1%82%D0%B0%D0%BF+%D0%B2%D0%B5%D0%B1%D0%B8%D0%BD%D0%B0%D1%80&source=web 429
+response: https://html.duckduckgo.com/html/ 202
+response: https://search.yahoo.com/search;_ylt=znGY9nwSfUByPE_6buX0043N;_ylu=NPGsXYzoqoaO-v8Pq0Etoj5cbLmggDu1ZrS8WSKC_hjoRUs?p=Model+Context+Protocol+%D0%BA%D0%BE%D0%BD%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D0%B8%D1%8F+%D0%BC%D0%B8%D1%82%D0%B0%D0%BF+%D0%B2%D0%B5%D0%B1%D0%B8%D0%BD%D0%B0%D1%80 200
+Processing request of type CallToolRequest
+response: https://grokipedia.com/api/typeahead?query=Model+Context+Protocol+tutorial+course+for+AI+agents&limit=1 200
+response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Model%20Context%20Protocol%20tutorial%20course%20for%20AI%20agents 429
+response: https://search.brave.com/search?q=Model+Context+Protocol+tutorial+course+for+AI+agents&source=web 429
+response: https://www.mojeek.com/search?q=Model+Context+Protocol+tutorial+course+for+AI+agents 200
+response: https://html.duckduckgo.com/html/ 202
+response: https://www.startpage.com/ 200
+response: https://www.startpage.com/sp/search 200
+response: https://search.yahoo.com/search;_ylt=ArhVCqFbdHGFNtlkpFSAbJxd;_ylu=BV5qYcPcpdLOxWw_KWT90x3JYq5yAXIlQgn7yVNe3UYHNPk?p=Model+Context+Protocol+tutorial+course+for+AI+agents 200
+Processing request of type CallToolRequest
+response: https://grokipedia.com/api/typeahead?query=Model+Context+Protocol+MCP+introduction&limit=1 200
+response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Model%20Context%20Protocol%20MCP%20introduction 200
+response: https://www.mojeek.com/search?q=Model+Context+Protocol+MCP+introduction 200
+response: https://search.brave.com/search?q=Model+Context+Protocol+MCP+introduction&source=web 429
+response: https://www.startpage.com/ 200
+response: https://www.startpage.com/sp/search 200
+response: https://html.duckduckgo.com/html/ 202
+response: https://search.yahoo.com/search;_ylt=HrKXDkkG9Bmd_AOe4ADRfwdL;_ylu=C40UIWW_HIJTDXdXTcM-w6mkNTKVSPqp8KGjDxAV-sIzdO4?p=Model+Context+Protocol+MCP+introduction 200
+Processing request of type CallToolRequest
+response: https://grokipedia.com/api/typeahead?query=MCP+protocol+course&limit=1 200
+response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=MCP%20protocol%20course 429
+response: https://search.yahoo.com/search;_ylt=FGGYNLofBDV_BU6LXTEUlWnW;_ylu=xmfvjpT-MMUKBtSZ3DguYIaNlvBjyrK03wiOvNbVj0E1m30?p=MCP+protocol+course 200
+response: https://www.startpage.com/ 200
+response: https://www.startpage.com/sp/search 200
+response: https://html.duckduckgo.com/html/ 202
+response: https://www.mojeek.com/search?q=MCP+protocol+course 200
+response: https://search.brave.com/search?q=MCP+protocol+course&source=web 429
+Processing request of type CallToolRequest
+response: https://grokipedia.com/api/typeahead?query=Model+Context+Protocol+meetup+webinar&limit=1 200
+response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Model%20Context%20Protocol%20meetup%20webinar 429
+response: https://search.yahoo.com/search;_ylt=850rDU58vda7HWu8pH-6S7lu;_ylu=VZQ2htdm7pqGdLXqK2RjytaMUlEFncAN_ogUJofvYtc1eKQ?p=Model+Context+Protocol+meetup+webinar 200
+response: https://search.brave.com/search?q=Model+Context+Protocol+meetup+webinar&source=web 429
+response: https://www.startpage.com/ 200
+response: https://www.startpage.com/sp/search 200
+response: https://html.duckduckgo.com/html/ 202
+response: https://www.mojeek.com/search?q=Model+Context+Protocol+meetup+webinar 200
+Processing request of type CallToolRequest
+HTTP Request: GET https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro "HTTP/1.1 200 OK"
+Processing request of type CallToolRequest
+HTTP Request: GET https://academy.claude.com/courses/introduction-to-model-context-protocol "HTTP/1.1 200 OK"
+Processing request of type CallToolRequest
+HTTP Request: GET https://huggingface.co/learn/mcp-course/unit1/introduction "HTTP/1.1 200 OK"
+Processing request of type CallToolRequest
+HTTP Request: GET https://learnopencv.com/introduction-to-model-context-protocol/ "HTTP/1.1 403 Forbidden"
+Processing request of type CallToolRequest
+HTTP Request: GET https://www.anthropic.com/news/model-context-protocol "HTTP/1.1 200 OK"
+Processing request of type CallToolRequest
+response: https://grokipedia.com/api/typeahead?query=MCP+Model+Context+Protocol+YouTube+video+tutorial&limit=1 200
+response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=MCP%20Model%20Context%20Protocol%20YouTube%20video%20tutorial 429
+response: https://www.mojeek.com/search?q=MCP+Model+Context+Protocol+YouTube+video+tutorial 200
+response: https://search.brave.com/search?q=MCP+Model+Context+Protocol+YouTube+video+tutorial&source=web 429
+response: https://www.startpage.com/ 200
+response: https://www.startpage.com/sp/search 200
+response: https://search.yahoo.com/search;_ylt=MSaA3ZB8koXe-MAAiCH4MKPE;_ylu=WomnmHMLj9XU4_7HifasIu91Sz6JAWZjn7XJMTI8WwDFfHw?p=MCP+Model+Context+Protocol+YouTube+video+tutorial 200
+Processing request of type CallToolRequest
+response: https://grokipedia.com/api/typeahead?query=MCP+Dev+Summit+conference+2026&limit=1 200
+response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=MCP%20Dev%20Summit%20conference%202026 200
+response: https://www.startpage.com/ 200
+response: https://www.startpage.com/sp/search 200
+response: https://search.brave.com/search?q=MCP+Dev+Summit+conference+2026&source=web 429
+response: https://search.yahoo.com/search;_ylt=z4bPu8kOJL2R_M8NI55NTdVa;_ylu=pgKvLe6G7X3XLG5BhHzrLmS7h_OvZf6-1GMlQS9DiROKqgk?p=MCP+Dev+Summit+conference+2026 200
+response: https://www.mojeek.com/search?q=MCP+Dev+Summit+conference+2026 200
+response: https://html.duckduckgo.com/html/ 202
+Processing request of type CallToolRequest
+HTTP Request: GET https://www.classcentral.com/course/youtube-model-context-protocol-mcp-in-26-minutes-no-code-code-tutorial-492760 "HTTP/1.1 403 Forbidden"
+Processing request of type CallToolRequest
+HTTP Request: GET https://www.youtube.com/watch?v=kOhLoixrJXo "HTTP/1.1 200 OK"
+Processing request of type CallToolRequest
+response: https://grokipedia.com/api/typeahead?query=MCP+Dev+Summit&limit=1 200
+response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=MCP%20Dev%20Summit 429
+response: https://www.startpage.com/ 200
+response: https://www.startpage.com/sp/search 200
+response: https://html.duckduckgo.com/html/ 202
+response: https://search.brave.com/search?q=MCP+Dev+Summit&source=web 429
+response: https://search.yahoo.com/search;_ylt=J4RRSRRoAijo3Kw_eMWc5juD;_ylu=GMpncCLe_3YQ1m0_FXfGPvFCFARZILOaabsX7mU3BceOyk0?p=MCP+Dev+Summit 200
+response: https://www.mojeek.com/search?q=MCP+Dev+Summit 200
+Processing request of type CallToolRequest
+response: https://grokipedia.com/api/typeahead?query=Model+Context+Protocol+events+2026&limit=1 200
+response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Model%20Context%20Protocol%20events%202026 429
+response: https://search.brave.com/search?q=Model+Context+Protocol+events+2026&source=web 429
+response: https://search.yahoo.com/search;_ylt=aB8_KqIcj4t5Nggsj6Eat1NM;_ylu=eHEVyNzdcnQ2uZisAfQSgRi2PRSG_e3Ao-ITnzsROMxYQgs?p=Model+Context+Protocol+events+2026 200
+response: https://www.mojeek.com/search?q=Model+Context+Protocol+events+2026 403
+response: https://html.duckduckgo.com/html/ 202
+response: https://www.startpage.com/ 200
+response: https://www.startpage.com/sp/search 200
+Processing request of type CallToolRequest
+HTTP Request: GET https://events.linuxfoundation.org/mcp-dev-summit-north-america/ "HTTP/1.1 200 OK"
+Processing request of type CallToolRequest
+HTTP Request: GET https://aaif.io/events "HTTP/1.1 200 OK"
+Processing request of type CallToolRequest
+HTTP Request: GET https://developereducators.com/best/mcp/ "HTTP/1.1 200 OK"
+[AGENT] topic='MCP (Model Context Protocol) для AI-агентов' provider=ddg model=anthropic/claude-haiku-5.5
+[STEP 1] TOOL CALL: search({"query": "MCP Model Context Protocol для AI-агентов"})
+[STEP 1] TOOL RESULT: search -> 46 chars
+[STEP 1] TOOL CALL: search({"query": "Model Context Protocol курс"})
+[STEP 1] TOOL RESULT: search -> 46 chars
+[STEP 1] TOOL CALL: search({"query": "Model Context Protocol конференция митап вебинар"})
+[STEP 1] TOOL RESULT: search -> 46 chars
+[STEP 1] TOOL CALL: search({"query": "Model Context Protocol tutorial course for AI agents"})
+[STEP 1] TOOL RESULT: search -> 46 chars
+[STEP 2] TOOL CALL: search({"query": "Model Context Protocol MCP introduction"})
+[STEP 2] TOOL RESULT: search -> 2940 chars
+[STEP 2] TOOL CALL: search({"query": "MCP protocol course"})
+[STEP 2] TOOL RESULT: search -> 46 chars
+[STEP 2] TOOL CALL: search({"query": "Model Context Protocol meetup webinar"})
+[STEP 2] TOOL RESULT: search -> 46 chars
+[STEP 3] TOOL CALL: fetch({"url": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro"})
+[STEP 3] TOOL RESULT: fetch -> 4000 chars
+[STEP 3] TOOL CALL: fetch({"url": "https://academy.claude.com/courses/introduction-to-model-context-protocol"})
+[STEP 3] TOOL RESULT: fetch -> 4000 chars
+[STEP 3] TOOL CALL: fetch({"url": "https://huggingface.co/learn/mcp-course/unit1/introduction"})
+[STEP 3] TOOL RESULT: fetch -> 3880 chars
+[STEP 3] TOOL CALL: fetch({"url": "https://learnopencv.com/introduction-to-model-context-protocol/"})
+[STEP 3] TOOL RESULT: fetch -> 219 chars
+[STEP 3] TOOL CALL: fetch({"url": "https://www.anthropic.com/news/model-context-protocol"})
+[STEP 3] TOOL RESULT: fetch -> 4000 chars
+[STEP 3] TOOL CALL: search({"query": "MCP Model Context Protocol YouTube video tutorial"})
+[STEP 3] TOOL RESULT: search -> 5639 chars
+[STEP 3] TOOL CALL: search({"query": "MCP Dev Summit conference 2026"})
+[STEP 3] TOOL RESULT: search -> 46 chars
+[STEP 4] TOOL CALL: fetch({"url": "https://www.classcentral.com/course/youtube-model-context-protocol-mcp-in-26-minutes-no-code-code-tutorial-492760"})
+[STEP 4] TOOL RESULT: fetch -> 269 chars
+[STEP 4] TOOL CALL: fetch({"url": "https://www.youtube.com/watch?v=kOhLoixrJXo"})
+[STEP 4] TOOL RESULT: fetch -> 269 chars
+[STEP 4] TOOL CALL: search({"query": "MCP Dev Summit"})
+[STEP 4] TOOL RESULT: search -> 2489 chars
+[STEP 4] TOOL CALL: search({"query": "Model Context Protocol events 2026"})
+[STEP 4] TOOL RESULT: search -> 46 chars
+[STEP 5] TOOL CALL: fetch({"url": "https://events.linuxfoundation.org/mcp-dev-summit-north-america/"})
+[STEP 5] TOOL RESULT: fetch -> 4000 chars
+[STEP 5] TOOL CALL: fetch({"url": "https://aaif.io/events"})
+[STEP 5] TOOL RESULT: fetch -> 1378 chars
+[STEP 5] TOOL CALL: fetch({"url": "https://developereducators.com/best/mcp/"})
+[STEP 5] TOOL RESULT: fetch -> 4000 chars
+=== FINAL ANSWER (step 6) ===
+# Подборка: MCP (Model Context Protocol) для AI-агентов
+
+Большинство найденных материалов на английском. Русскоязычных курсов и мероприятий поиск не нашёл. Часть запросов вернула ошибку «No results found», поэтому я переформулировал их на английском. Страницы Class Central и LearnOpenCV вернули 403, поэтому я их не читал и в подборку не включил. Текущую дату я не знаю, а некоторые даты мероприятий в результатах поиска могут быть уже прошедшими, их стоит проверить.
+
+## Начальный уровень
+
+**1. What is the Model Context Protocol (MCP)?**
+- URL: https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro
+- Тип: статья (официальная документация)
+- Описание: Официальное введение в MCP: открытый стандарт, который подключает AI-приложения к данным, инструментам и рабочим процессам. Объясняется аналогия с USB-C и приводятся примеры использования.
+- Уровень: начальный
+- Формат: бесплатно, онлайн
+
+**2. Introducing the Model Context Protocol (Anthropic)**
+- URL: https://www.anthropic.com/news/model-context-protocol
+- Тип: статья (анонс от 25.11.2024)
+- Описание: Исходный анонс MCP как открытого стандарта. В нём описаны мотивация, архитектура (серверы и клиенты) и первые готовые серверы.
+- Уровень: начальный
+- Формат: бесплатно, онлайн
+
+**3. Introduction to Model Context Protocol (MCP), Unit 1 (Hugging Face)**
+- URL: https://huggingface.co/learn/mcp-course/unit1/introduction
+- Тип: курс (первый модуль открытого курса)
+- Описание: Вводный модуль о проблеме интеграции M×N и о базовых понятиях MCP. Подходит тем, кто хочет понять идею до написания кода.
+- Уровень: начальный
+- Формат: бесплатно, онлайн. Явной цены на странице нет, курс открыт.
+
+**4. MCP In 26 Minutes (Model Context Protocol)**
+- URL: https://www.youtube.com/watch?v=kOhLoixrJXo
+- Тип: видео
+- Описание: Краткий обзор того, что такое MCP, как работают MCP-серверы и как создать свой сервер как без кода, так и с кодом. Описание взято из результатов поиска, страницу видео я полностью не прочитал.
+- Уровень: начальный
+- Формат: бесплатно, онлайн
+
+## Средний уровень
+
+**5. Introduction to Model Context Protocol (Claude Academy)**
+- URL: https://academy.claude.com/courses/introduction-to-model-context-protocol
+- Тип: курс
+- Описание: 10 уроков примерно на 1 час с практикой на Python SDK. Вы создаёте MCP-серверы с tools, resources и prompts, а также MCP-клиенты, итог — итоговая работа с системой управления документами. Нужны базовый Python и понимание async/await.
+- Уровень: средний
+- Формат: онлайн. Цена на странице не указана (нужен вход в аккаунт, чтобы сохранять прогресс), поэтому статус «бесплатно» я не подтверждаю.
+
+**6. MCP Tutorial: Complete Guide for 2026**
+- URL: https://www.youtube.com/watch?v=9UxGxWIQSso
+- Тип: видео
+- Описание: По описанию в результатах поиска, видео проходит от базовых понятий до продвинутых сценариев. Саму страницу я не читал, поэтому уровень указан приблизительно.
+- Уровень: начальный–продвинутый (по описанию)
+- Формат: бесплатно, онлайн
+
+**7. Лучшие видео по MCP (подборка developereducators.com)**
+- URL: https://developereducators.com/best/mcp/
+- Тип: статья (подборка видео)
+- Описание: Рейтинг видеоуроков по MCP по просмотрам с фильтром по уровню и доступному времени. Например, есть видео Google Cloud Tech «How Model Context Protocol (MCP) actually works» (8 мин) и видео James Montemagno про VS Code + MCP (22 мин, уровень «начальный»).
+- Уровень: начальный–средний
+- Формат: бесплатно, онлайн
+
+## Продвинутый уровень (мероприятия)
+
+**8. MCP Dev Summit North America 2026**
+- URL: https://events.linuxfoundation.org/mcp-dev-summit-north-america/
+- Тип: мероприятие (конференция)
+- Описание: Техническая конференция по масштабированию MCP, безопасной оркестрации, наблюдаемости и корпоративной интеграции. Выступали представители Duolingo, Workato, Docker и AWS. Записи лежат на YouTube-канале Agentic AI Foundation.
+- Уровень: продвинутый
+- Формат: платно (регистрация), офлайн, Нью-Йорк, 2–3 апреля 2026. Событие уже прошло.
+
+**9. MCP Dev Summit Bengaluru 2026**
+- URL: https://mcpbengaluru26.sched.com/
+- Тип: мероприятие (конференция)
+- Описание: Расписание сессий конференции MCP Dev Summit в Бангалоре. По результатам поиска дата — 9 июня 2026. Программу я не открывал, поэтому подробностей не знаю.
+- Уровень: продвинутый
+- Формат: платно (регистрация), офлайн. Актуальность даты нужно проверить.
+
+**10. AGNTCon + MCPCon (Agentic AI Foundation)**
+- URL: https://aaif.io/events
+- Тип: мероприятие (серия конференций и митапов)
+- Описание: Страница событий Agentic AI Foundation. На баннере указано AGNTCon+MCPCon, 28–29 апреля, Сан-Франциско. Год на странице не указан, поэтому дату нужно проверить самостоятельно.
+- Уровень: продвинутый
+- Формат: офлайн, платно (по аналогии с другими конференциями фонда, не подтверждено)
+
+## Итог и что можно сделать дальше
+
+- Для старта: документация MCP (1), анонс Anthropic (2) и вводный модуль Hugging Face (3). Для видео подойдёт «MCP In 26 Minutes» (4).
+- Для практики: курс Claude Academy (5). Нужен базовый Python.
+- Для мероприятий: MCP Dev Summit и связанные события фонда AAIF. Точные даты стоит проверить на официальных страницах.
+
+Могу сделать следующее:
+- поискать русскоязычные курсы и статьи по MCP;
+- найти свежие мероприятия и проверить даты;
+- подробнее прочитать программу курса Hugging Face или Claude Academy.
