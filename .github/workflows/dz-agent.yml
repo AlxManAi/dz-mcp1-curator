@@ -15,11 +15,14 @@ jobs:
         run: pip install -r requirements.txt
       - name: Run agent
         env:
-          LLM_API_KEY: "*** secrets.LLM_API_KEY }}"
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: "https://routerai.ru/api/v1"
           LLM_MODEL: "${{ vars.LLM_MODEL || 'anthropic/claude-haiku-5.5' }}"
           SEARCH_PROVIDER: "ddg"
-        run: python main.py "MCP (Model Context Protocol) для AI-агентов" | tee agent_run.log
+        run: |
+          set -o pipefail
+          echo "LLM_API_KEY length: ${#LLM_API_KEY}"
+          python main.py "MCP (Model Context Protocol) для AI-агентов" 2>&1 | tee agent_run.log
       - name: Upload run log
         uses: actions/upload-artifact@v4
         with:
