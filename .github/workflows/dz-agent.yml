@@ -1,0 +1,27 @@
+name: DZ MCP-1 agent run
+
+on:
+  workflow_dispatch:
+
+jobs:
+  run-agent:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install deps
+        run: pip install -r requirements.txt
+      - name: Run agent
+        env:
+          LLM_API_KEY: "*** secrets.LLM_API_KEY }}"
+          LLM_BASE_URL: "https://routerai.ru/api/v1"
+          LLM_MODEL: "${{ vars.LLM_MODEL || 'anthropic/claude-haiku-5.5' }}"
+          SEARCH_PROVIDER: "ddg"
+        run: python main.py "MCP (Model Context Protocol) для AI-агентов" | tee agent_run.log
+      - name: Upload run log
+        uses: actions/upload-artifact@v4
+        with:
+          name: agent-run-log
+          path: agent_run.log
